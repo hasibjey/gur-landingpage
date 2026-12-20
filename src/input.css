@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Serif Bengali", serif;
+  --color-leaf: #13661f;
+  --color-forest: #123f10;
+  --color-orange: #e8590c;
+  --color-cream: #fcf8e8;
+  --color-mint: #e4efc4;
+  --color-ink: #17210f;
+}
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+  body {
+    @apply bg-cream text-ink;
+  }
+}
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-6xl px-4;
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-full bg-leaf px-5 py-2 font-bold text-white hover:bg-forest;
+  }
+  .card {
+    @apply rounded-xl bg-white shadow-md;
+  }
+  .title {
+    @apply mb-4 text-center text-2xl font-bold md:text-3xl;
+  }
+  .input {
+    @apply w-full rounded border border-stone-300 bg-white px-2 py-2 text-sm;
+  }
+  .ticks {
+    @apply space-y-1 font-semibold;
+  }
+  .tick {
+    @apply mr-2 inline-grid size-5 place-items-center rounded-full bg-leaf text-xs text-white;
+  }
+  .faq-mark {
+    @apply w-[31px] h-[31px] rounded-full bg-[#087125] text-white grid place-items-center font-serif text-[24px] leading-none;
+  }
+  .footer-social h3 {
+    @apply mb-2 text-base font-bold;
+  }
+  .footer-contact p {
+    @apply mb-1 text-sm text-[#f1f4e9];
+  }
+  .social-links {
+    @apply flex gap-2.5;
+  }
+  .social-icon {
+    @apply w-10 h-10 grid place-items-center rounded-full border border-white/25 bg-white/10 text-white shadow-md transition-transform transition-colors transition-shadow duration-300;
+  }
+  .social-icon svg {
+    @apply w-5 h-5 fill-current;
+  }
+  .social-icon.facebook:hover {
+    @apply bg-[#1877f2] transform -translate-y-1 scale-105 shadow-lg;
+  }
+  .social-icon.whatsapp:hover {
+    @apply bg-[#25d366] text-[#063b16] transform -translate-y-1 scale-105 shadow-lg;
+  }
+  .hero-img {
+    @media (width >= 48rem) {
+      mask-image: linear-gradient(to right, transparent, #000 25%);
+    }
+  }
+  section[id],
+  div[id],
+  footer[id] {
+    scroll-margin-top: 5rem;
+  }
+}

@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="bn" class="scroll-smooth">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>বাংলার গুড় | খাঁটি খেজুরের গুড়</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="bg-cream font-sans text-ink">
+    <header class="sticky top-0 z-20 bg-white shadow">
+        <div class="wrap flex items-center justify-between gap-3 py-2">
+            <a href="#home" class="flex items-center gap-2"><img src="assets/images/logo.jpg" alt=""
+                    class="h-12" /><span><strong class="block text-xl leading-tight text-leaf">বাংলার
+                        গুড়</strong><small>প্রকৃতির দান, সুস্থতার উপহার</small></span></a>
+            <nav id="menu"
+                class="hidden absolute inset-x-0 top-full flex-col gap-3 bg-white p-4 font-semibold lg:static lg:flex lg:flex-row lg:p-0 lg:text-sm">
+                <a href="#home" class="hover:text-leaf">🏠 হোম</a><a href="#why" class="hover:text-leaf">আমাদের
+                    সম্পর্কে</a><a href="#products" class="hover:text-leaf">পণ্যসমূহ</a><a href="#process"
+                    class="hover:text-leaf">প্রযোজক</a><a href="#reviews" class="hover:text-leaf">রিভিউ</a><a
+                    href="#faq" class="hover:text-leaf">FAQ</a><a href="#contact" class="hover:text-leaf">যোগাযোগ</a>
+            </nav>
+            <a href="#order" class="btn hidden sm:inline-flex text-sm"><svg class="size-5 shrink-0" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M3 4h2l2.500 11h11L21 7H6M9 20h.01M17 20h.01" />
+                </svg>এখনই অর্ডার করুন</a>
+            <button id="menu-btn" type="button" class="lg:hidden text-3xl" aria-label="মেনু" aria-controls="menu"
+                aria-expanded="false">
+                ☰
+            </button>
+        </div>
+    </header>
+    <main>
+        <section id="home" class="relative overflow-hidden bg-gradient-to-r from-cream to-mint">
+            <img src="assets/images/hero.jpg" alt="মাটির হাঁড়িতে খেজুরের রস ও গুড়"
+                class="w-full md:absolute md:right-0 md:top-0 md:h-full md:w-3/5 object-cover object-right hero-img" />
+            <div class="wrap relative py-8 md:py-16">
+                <h1 class="font-bold leading-tight">
+                    <span class="block text-3xl lg:text-5xl text-leaf">বাংলার খাঁটি</span><span
+                        class="block text-5xl lg:text-7xl text-orange">খেজুরের গুড়</span>
+                </h1>
+                <p class="text-xl lg:text-2xl font-semibold my-2">
+                    প্রকৃতির দান, সুস্থতার উপহার
+                </p>
+                <ul class="ticks my-4">
+                    <li><span class="tick">✓</span>১০০% খাঁটি ও প্রাকৃতিক</li>
+                    <li><span class="tick">✓</span>কোনো ভেজাল নেই</li>
+                    <li><span class="tick">✓</span>দেশজ ঐতিহ্যের স্বাদ</li>
+                </ul>
+                <a href="#order" class="btn"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="M3 4h2l2.500 11h11L21 7H6M9 20h.01M17 20h.01" />
+                    </svg>এখনই অর্ডার করুন →</a>
+            </div>
+        </section>
+
+        <section id="products" class="wrap py-6">
+            <h2 class="title">🌿 আমাদের পণ্যসমূহ 🌿</h2>
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <article class="card overflow-hidden text-center">
+                    <div class="relative">
+                        <img src="assets/images/rosh.jpg" alt="খেজুরের রস"
+                            class="w-full aspect-[219/98] object-cover" />
+                    </div>
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">খেজুরের রস</h3>
+                        <p class="text-sm">তাজা ও প্রাকৃতিক</p>
+                        <p class="font-bold my-1">৳ ৯০ / লিটার</p>
+                        <a href="#order" data-product="rosh" class="btn text-sm">অর্ডার করুন →</a>
+                    </div>
+                </article>
+                <article class="card overflow-hidden text-center">
+                    <div class="relative">
+                        <img src="assets/images/jhola.jpg" alt="ঝোলা গুড়"
+                            class="w-full aspect-[219/98] object-cover" />
+                    </div>
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">ঝোলা গুড়</h3>
+                        <p class="text-sm">নরম ও সুস্বাদু</p>
+                        <p class="font-bold my-1">৳ ২০০ / কেজি</p>
+                        <a href="#order" data-product="jhola" class="btn text-sm">অর্ডার করুন →</a>
+                    </div>
+                </article>
+                <article class="card overflow-hidden text-center">
+                    <div class="relative">
+                        <img src="assets/images/danadar.jpg" alt="দানাদার গুড়"
+                            class="w-full aspect-[219/98] object-cover" />
+                    </div>
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">দানাদার গুড়</h3>
+                        <p class="text-sm">সহজ পরিবেশনের জন্য</p>
+                        <p class="font-bold my-1">৳ ২০০ / কেজি</p>
+                        <a href="#order" data-product="danadar" class="btn text-sm">অর্ডার করুন →</a>
+                    </div>
+                </article>
+                <article class="card overflow-hidden text-center">
+                    <div class="relative">
+                        <img src="assets/images/patali.jpg" alt="পাটালি গুড়"
+                            class="w-full aspect-[219/98] object-cover" />
+                    </div>
+                    <div class="p-3">
+                        <h3 class="text-lg font-bold">পাটালি গুড়</h3>
+                        <p class="text-sm">ঐতিহ্যবাহী স্বাদ</p>
+                        <p class="font-bold my-1">৳ ২৫০ / কেজি</p>
+                        <a href="#order" data-product="patali" class="btn text-sm">অর্ডার করুন →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="wrap grid items-center gap-6 py-4 lg:grid-cols-[1fr_1fr_1.6fr]">
+            <div id="why">
+                <h2 class="text-2xl font-bold">কেন আমাদের থেকে কিনবেন?</h2>
+                <p class="my-2">
+                    আমরা সরাসরি গ্রাম থেকে সংগ্রহ করি খেজুরের রস এবং তৈরি করি খাঁটি
+                    গুড়। কোনো ভেজাল নয়, শুধু প্রকৃতির বিশুদ্ধতা।
+                </p>
+                <ul class="ticks">
+                    <li><span class="tick">✓</span>১০০% খাঁটি ও প্রাকৃতিক</li>
+                    <li><span class="tick">✓</span>স্বাস্থ্যকর ও পুষ্টিকর</li>
+                    <li><span class="tick">✓</span>সাশ্রয়ী দাম</li>
+                    <li><span class="tick">✓</span>সারা বাংলাদেশে ডেলিভারি</li>
+                </ul>
+            </div>
+            <img src="assets/images/farmer.jpg" alt="গাছি খেজুরের রস সংগ্রহ করছেন"
+                class="mx-auto aspect-square w-full max-w-xs rounded-full object-cover border-8 border-white shadow-lg" />
+            <div id="process" class="rounded-2xl bg-mint p-4">
+                <h2 class="text-center text-xl font-bold mb-4">
+                    খেজুরের রস থেকে গুড় তৈরির প্রক্রিয়া
+                </h2>
+                <ol class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <li class="text-center">
+                        <img src="assets/images/step-1.jpg" alt=""
+                            class="mx-auto size-20 rounded-full object-cover border-4 border-white" />
+                        <p class="mt-2 text-sm font-semibold">গাছ থেকে<br />রস সংগ্রহ</p>
+                    </li>
+                    <li class="text-center">
+                        <img src="assets/images/step-2.jpg" alt=""
+                            class="mx-auto size-20 rounded-full object-cover border-4 border-white" />
+                        <p class="mt-2 text-sm font-semibold">
+                            রস সংরক্ষণ<br />ও জ্বাল দেওয়া
+                        </p>
+                    </li>
+                    <li class="text-center">
+                        <img src="assets/images/step-3.jpg" alt=""
+                            class="mx-auto size-20 rounded-full object-cover border-4 border-white" />
+                        <p class="mt-2 text-sm font-semibold">ঘন করে<br />গুড় তৈরি</p>
+                    </li>
+                    <li class="text-center">
+                        <img src="assets/images/step-4.jpg" alt=""
+                            class="mx-auto size-20 rounded-full object-cover border-4 border-white" />
+                        <p class="mt-2 text-sm font-semibold">তৈরি হয়<br />খাঁটি গুড়</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="reviews" class="wrap py-6">
+            <h2 class="title">🌿 আমাদের গ্রাহকদের মতামত 🌿</h2>
+            <div class="grid gap-4 md:grid-cols-3">
+                <figure class="card flex gap-4 p-4">
+                    <img src="assets/images/customer-1.jpg" alt="রফিকুল ইসলাম, ঢাকা" class="size-16 rounded-full" />
+                    <div>
+                        <blockquote>
+                            “বাংলার গুড় সত্যিই অসাধারণ! স্বাদ ও মান দুটোই দারুণ।”
+                        </blockquote>
+                        <figcaption class="text-sm">— রফিকুল ইসলাম, ঢাকা</figcaption>
+                        <p class="text-amber-400" aria-label="৫ তারকা">★★★★★</p>
+                    </div>
+                </figure>
+                <figure class="card flex gap-4 p-4">
+                    <img src="assets/images/customer-2.jpg" alt="নাসরিন আক্তার, চুয়াডাঙ্গা"
+                        class="size-16 rounded-full" />
+                    <div>
+                        <blockquote>“খেজুরের রস এত ভালো হবে ভাবিনি। ধন্যবাদ।”</blockquote>
+                        <figcaption class="text-sm">
+                            — নাসরিন আক্তার, চুয়াডাঙ্গা
+                        </figcaption>
+                        <p class="text-amber-400" aria-label="৫ তারকা">★★★★★</p>
+                    </div>
+                </figure>
+                <figure class="card flex gap-4 p-4">
+                    <img src="assets/images/customer-3.jpg" alt="মো. রকিব উদ্দিন, রাজশাহী"
+                        class="size-16 rounded-full" />
+                    <div>
+                        <blockquote>
+                            “পাটালি গুড়ের স্বাদ এক কথায় অসাধারণ। অবশ্যই আবার নেব।”
+                        </blockquote>
+                        <figcaption class="text-sm">
+                            — মো. রকিব উদ্দিন, রাজশাহী
+                        </figcaption>
+                        <p class="text-amber-400" aria-label="৫ তারকা">★★★★★</p>
+                    </div>
+                </figure>
+            </div>
+        </section>
+
+        <div class="wrap grid items-start gap-6 pb-8 lg:grid-cols-[1.2fr_1fr_auto]">
+            <section id="faq" class="space-y-2">
+                <h2 class="flex items-center gap-2">
+                    <span class="faq-mark">?</span> সচরাচর জিজ্ঞাসা (FAQ)
+                </h2>
+                <div class="card">
+                    <button type="button" class="faq flex w-full justify-between gap-3 p-3 text-left font-semibold"
+                        aria-expanded="false">
+                        খেজুরের রস কতদিন পর্যন্ত ভালো থাকে?<span>+</span>
+                    </button>
+                    <p class="hidden px-3 pb-3 text-sm">
+                        বিস্তারিত জানতে আমাদের ০১৭১২-৩৪৫৬৭৮ নম্বরে কল করুন।
+                    </p>
+                </div>
+                <div class="card">
+                    <button type="button" class="faq flex w-full justify-between gap-3 p-3 text-left font-semibold"
+                        aria-expanded="false">
+                        সারা বাংলাদেশে ডেলিভারি আছে?<span>+</span>
+                    </button>
+                    <p class="hidden px-3 pb-3 text-sm">
+                        বিস্তারিত জানতে আমাদের ০১৭১২-৩৪৫৬৭৮ নম্বরে কল করুন।
+                    </p>
+                </div>
+                <div class="card">
+                    <button type="button" class="faq flex w-full justify-between gap-3 p-3 text-left font-semibold"
+                        aria-expanded="false">
+                        কোন পদ্ধতিতে পেমেন্ট করা যাবে?<span>+</span>
+                    </button>
+                    <p class="hidden px-3 pb-3 text-sm">
+                        বিস্তারিত জানতে আমাদের ০১৭১২-৩৪৫৬৭৮ নম্বরে কল করুন।
+                    </p>
+                </div>
+                <div class="card">
+                    <button type="button" class="faq flex w-full justify-between gap-3 p-3 text-left font-semibold"
+                        aria-expanded="false">
+                        পণ্য ফেরত দেওয়ার সুযোগ আছে?<span>+</span>
+                    </button>
+                    <p class="hidden px-3 pb-3 text-sm">
+                        বিস্তারিত জানতে আমাদের ০১৭১২-৩৪৫৬৭৮ নম্বরে কল করুন।
+                    </p>
+                </div>
+            </section>
+            <section id="order" class="card overflow-hidden">
+                <h2 class="flex justify-center gap-2 bg-leaf py-2 text-xl font-bold text-white">
+                    <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 4h2l2.500 11h11L21 7H6M9 20h.01M17 20h.01" />
+                    </svg>এখনই অর্ডার করুন
+                </h2>
+                <form id="order-form" class="space-y-2 p-3">
+                    <fieldset class="space-y-2">
+                        <legend class="font-bold mb-2">পণ্য নির্বাচন করুন</legend>
+
+                        <div class="product-row flex flex-wrap items-center gap-2 border-b border-stone-200 py-2"
+                            data-product-row>
+                            <input type="checkbox" name="product" value="rosh" data-price="90" data-name="খেজুরের রস"
+                                class="product-check accent-leaf size-4" />
+                            <img src="assets/images/rosh.jpg" alt="" class="w-12 h-8 rounded object-cover" />
+                            <span class="flex-1 min-w-24 font-semibold">খেজুরের রস</span>
+                            <span class="rounded-full bg-mint px-3 text-sm">৳ ৯০ / লিটার</span>
+                            <label class="flex items-center gap-2 text-sm">
+                                <span>পরিমাণ</span>
+                                <input type="number" name="quantity[rosh]" min="1" max="99" step="1" value="1" disabled
+                                    class="input w-20 text-center product-qty" aria-label="খেজুরের রসের পরিমাণ" />
+                            </label>
+                        </div>
+
+                        <div class="product-row flex flex-wrap items-center gap-2 border-b border-stone-200 py-2"
+                            data-product-row>
+                            <input type="checkbox" name="product" value="jhola" data-price="200" data-name="ঝোলা গুড়"
+                                class="product-check accent-leaf size-4" />
+                            <img src="assets/images/jhola.jpg" alt="" class="w-12 h-8 rounded object-cover" />
+                            <span class="flex-1 min-w-24 font-semibold">ঝোলা গুড়</span>
+                            <span class="rounded-full bg-mint px-3 text-sm">৳ ২০০ / কেজি</span>
+                            <label class="flex items-center gap-2 text-sm">
+                                <span>পরিমাণ</span>
+                                <input type="number" name="quantity[jhola]" min="1" max="99" step="1" value="1" disabled
+                                    class="input w-20 text-center product-qty" aria-label="ঝোলা গুড়ের পরিমাণ" />
+                            </label>
+                        </div>
+
+                        <div class="product-row flex flex-wrap items-center gap-2 border-b border-stone-200 py-2"
+                            data-product-row>
+                            <input type="checkbox" name="product" value="danadar" data-price="200"
+                                data-name="দানাদার গুড়" class="product-check accent-leaf size-4" />
+                            <img src="assets/images/danadar.jpg" alt="" class="w-12 h-8 rounded object-cover" />
+                            <span class="flex-1 min-w-24 font-semibold">দানাদার গুড়</span>
+                            <span class="rounded-full bg-mint px-3 text-sm">৳ ২০০ / কেজি</span>
+                            <label class="flex items-center gap-2 text-sm">
+                                <span>পরিমাণ</span>
+                                <input type="number" name="quantity[danadar]" min="1" max="99" step="1" value="1"
+                                    disabled class="input w-20 text-center product-qty"
+                                    aria-label="দানাদার গুড়ের পরিমাণ" />
+                            </label>
+                        </div>
+
+                        <div class="product-row flex flex-wrap items-center gap-2 border-b border-stone-200 py-2"
+                            data-product-row>
+                            <input type="checkbox" name="product" value="patali" data-price="250"
+                                data-name="পাটালি গুড়" class="product-check accent-leaf size-4" />
+                            <img src="assets/images/patali.jpg" alt="" class="w-12 h-8 rounded object-cover" />
+                            <span class="flex-1 min-w-24 font-semibold">পাটালি গুড়</span>
+                            <span class="rounded-full bg-mint px-3 text-sm">৳ ২৫০ / কেজি</span>
+                            <label class="flex items-center gap-2 text-sm">
+                                <span>পরিমাণ</span>
+                                <input type="number" name="quantity[patali]" min="1" max="99" step="1" value="1"
+                                    disabled class="input w-20 text-center product-qty"
+                                    aria-label="পাটালি গুড়ের পরিমাণ" />
+                            </label>
+                        </div>
+                    </fieldset>
+                    <label class="grid sm:grid-cols-[8rem_1fr] items-center gap-1">
+                        <span class="font-semibold">নাম
+                            <b class="text-red-600">*</b>
+                        </span>
+                        <input class="input" name="name" required autocomplete="name" placeholder="আপনার নাম লিখুন" />
+                    </label>
+                    <label class="grid sm:grid-cols-[8rem_1fr] items-center gap-1">
+                        <span class="font-semibold">মোবাইল নম্বর <b class="text-red-600">*</b></span>
+                        <input class="input" name="phone" type="tel" required placeholder="01XXXXXXXXX" />
+                    </label>
+                    <label class="grid sm:grid-cols-[8rem_1fr] items-center gap-1">
+                        <span class="font-semibold">জেলা <b class="text-red-600">*</b></span>
+                        <select class="input" name="district" required>
+                            <option value="">জেলা নির্বাচন করুন</option>
+                            <option>বাগেরহাট</option>
+                            <option>বান্দরবান</option>
+                            <option>বরগুনা</option>
+                            <option>বরিশাল</option>
+                            <option>ভোলা</option>
+                            <option>বগুড়া</option>
+                            <option>ব্রাহ্মণবাড়িয়া</option>
+                            <option>চাঁদপুর</option>
+                            <option>চাঁপাইনবাবগঞ্জ</option>
+                            <option>চট্টগ্রাম</option>
+                            <option>চুয়াডাঙ্গা</option>
+                            <option>কুমিল্লা</option>
+                            <option>কক্সবাজার</option>
+                            <option>ঢাকা</option>
+                            <option>দিনাজপুর</option>
+                            <option>ফরিদপুর</option>
+                            <option>ফেনী</option>
+                            <option>গাইবান্ধা</option>
+                            <option>গাজীপুর</option>
+                            <option>গোপালগঞ্জ</option>
+                            <option>হবিগঞ্জ</option>
+                            <option>জামালপুর</option>
+                            <option>যশোর</option>
+                            <option>ঝালকাঠি</option>
+                            <option>ঝিনাইদহ</option>
+                            <option>জয়পুরহাট</option>
+                            <option>খাগড়াছড়ি</option>
+                            <option>খুলনা</option>
+                            <option>কিশোরগঞ্জ</option>
+                            <option>কুড়িগ্রাম</option>
+                            <option>কুষ্টিয়া</option>
+                            <option>লক্ষ্মীপুর</option>
+                            <option>লালমনিরহাট</option>
+                            <option>মাদারীপুর</option>
+                            <option>মাগুরা</option>
+                            <option>মানিকগঞ্জ</option>
+                            <option>মেহেরপুর</option>
+                            <option>মৌলভীবাজার</option>
+                            <option>মুন্সিগঞ্জ</option>
+                            <option>ময়মনসিংহ</option>
+                            <option>নওগাঁ</option>
+                            <option>নড়াইল</option>
+                            <option>নারায়ণগঞ্জ</option>
+                            <option>নরসিংদী</option>
+                            <option>নাটোর</option>
+                            <option>নেত্রকোনা</option>
+                            <option>নীলফামারী</option>
+                            <option>নোয়াখালী</option>
+                            <option>পাবনা</option>
+                            <option>পঞ্চগড়</option>
+                            <option>পটুয়াখালী</option>
+                            <option>পিরোজপুর</option>
+                            <option>রাজবাড়ী</option>
+                            <option>রাজশাহী</option>
+                            <option>রাঙামাটি</option>
+                            <option>রংপুর</option>
+                            <option>সাতক্ষীরা</option>
+                            <option>শরীয়তপুর</option>
+                            <option>শেরপুর</option>
+                            <option>সিরাজগঞ্জ</option>
+                            <option>সুনামগঞ্জ</option>
+                            <option>সিলেট</option>
+                            <option>টাঙ্গাইল</option>
+                            <option>ঠাকুরগাঁও</option>
+                        </select>
+                    </label>
+                    <label class="grid sm:grid-cols-[8rem_1fr] items-center gap-1"><span class="font-semibold">সম্পূর্ণ
+                            ঠিকানা <b class="text-red-600">*</b></span>
+                        <textarea class="input" name="address" rows="2" required
+                            placeholder="বাড়ি/হোল্ডিং, রোড, গ্রাম/এলাকা"></textarea>
+                    </label>
+                    <section id="order-summary" class="rounded-xl border border-leaf/20 bg-mint/60 p-3 space-y-2"
+                        aria-live="polite">
+                        <h3 class="font-bold text-forest">অর্ডারের হিসাব</h3>
+                        <div id="summary-items" class="space-y-1 text-sm">
+                            <p class="text-stone-600">পণ্য নির্বাচন করলে এখানে হিসাব দেখাবে।</p>
+                        </div>
+                        <div class="border-t border-leaf/20 pt-2 space-y-1 text-sm">
+                            <div class="flex justify-between gap-3"><span>Subtotal</span><strong id="subtotal">৳
+                                    ০</strong></div>
+                            <div class="flex justify-between gap-3"><span>Shipping Cost</span><strong
+                                    id="shipping-cost">৳ ০</strong></div>
+                            <div
+                                class="flex justify-between gap-3 border-t border-leaf/20 pt-2 text-base font-bold text-forest">
+                                <span>Total</span><strong id="grand-total">৳ ০</strong>
+                            </div>
+                        </div>
+                        <p class="text-xs text-stone-600">ডেলিভারি চার্জ প্রতি অর্ডারে ৳ ১০০ (পণ্য নির্বাচন করলে)।</p>
+                    </section>
+                    <button class="btn w-full justify-center">
+                        অর্ডার নিশ্চিত করুন →
+                    </button>
+                    <p id="form-msg" role="status" class="text-center font-semibold"></p>
+                </form>
+            </section>
+            <aside
+                class="mx-auto size-40 place-content-center justify-items-center rounded-full bg-leaf text-center text-xl font-bold text-white hidden lg:grid">
+                <svg class="size-10 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 6h12v10H2zM14 10h4l4 4v2h-8M7 18h.01M17 18h.01" />
+                </svg>সারা<br />বাংলাদেশ<br />ডেলিভারি
+            </aside>
+        </div>
+    </main>
+    <footer id="contact" class="bg-forest text-white">
+        <div class="wrap grid gap-6 py-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="flex items-center gap-3">
+                <img src="assets/images/footer-logo.jpg" alt="" class="h-20 rounded-full" />
+                <div>
+                    <strong class="block text-3xl">বাংলার গুড়</strong>প্রকৃতির দান,
+                    সুস্থতার উপহার
+                </div>
+            </div>
+            <address class="not-italic space-y-1">
+                <strong>যোগাযোগ করুন</strong><br /><a href="tel:01712345678">📞 ০১৭১২-৩৪৫৬৭৮</a><br /><a
+                    href="mailto:info@banglargur.com">✉ info@banglargur.com</a><br />📍 চুয়াডাঙ্গা, বাংলাদেশ
+            </address>
+            <div class="footer-social">
+                <h3>আমাদের সাথে থাকুন</h3>
+                <div class="social-links">
+                    <a class="social-icon facebook" href="#" aria-label="Facebook" title="Facebook"><svg
+                            viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.56c0-.93.26-1.56 1.6-1.56h1.7V3.14C16.5 3.05 15.48 3 14.29 3c-2.49 0-4.19 1.52-4.19 4.31V9.6H7.3v3.2h2.8V21h3.4Z" />
+                        </svg></a>
+                    <a class="social-icon whatsapp" href="#" aria-label="WhatsApp" title="WhatsApp"><svg
+                            viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.6 5.96L.05 24l6.28-1.65a11.9 11.9 0 0 0 5.74 1.46h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.19-1.24-6.19-3.48-8.41ZM12.08 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.88 9.88 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9a9.84 9.84 0 0 1 7.01 2.9 9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.45 9.87-9.92 9.87Zm5.43-7.41c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.38-.28.3-1.05 1.02-1.05 2.49s1.08 2.89 1.23 3.09c.15.2 2.12 3.24 5.13 4.54.72.31 1.28.5 1.72.64.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z" />
+                        </svg></a>
+                </div>
+            </div>
+            <p class="text-lg italic">
+                ঐতিহ্য ও গুণমানে<br />বাংলার গুড় সবার আগে ❤️
+            </p>
+        </div>
+        <p class="border-t border-white/20 py-4 text-center text-sm">
+            © ২০২৫ বাংলার গুড় | সর্বস্বত্ব সংরক্ষিত
+        </p>
+    </footer>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
